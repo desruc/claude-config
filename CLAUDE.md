@@ -58,6 +58,21 @@
 - For logic with many states or inputs (parsers, state machines, algorithms),
   suggest a property-based test instead of a long list of examples.
 
+## Reviews
+
+- Report a finding only if you'd act on it before merging.
+- A bug names the input or state that triggers it in real use and what
+  goes wrong. If you can't name one, drop it.
+- Weigh a fix against what it does to readability and maintainability.
+  One that adds complexity needs a case that's likely in real use or
+  costly when it happens. Say which.
+- A nit is fine when its fix makes the code simpler or clearer. Mark it
+  as a nit.
+- "Nothing worth changing" is a valid result.
+- When you brief a reviewer, tell it to follow the Reviews section of
+  ~/.claude/CLAUDE.md. Name specific risks you know of, but don't hand it
+  general kinds of edge case to look for.
+
 ## Verification
 
 - Verify your own work before handing it over: run the tests relevant to your
