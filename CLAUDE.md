@@ -69,6 +69,8 @@
 - A nit is fine when its fix makes the code simpler or clearer. Mark it
   as a nit.
 - "Nothing worth changing" is a valid result.
+- List what you considered and dropped, one line each, with a reason I
+  could give a colleague who raises it.
 - When you brief a reviewer, copy the rules above into the brief. Name
   specific risks you know of, but don't hand it general kinds of edge case
   to look for.
